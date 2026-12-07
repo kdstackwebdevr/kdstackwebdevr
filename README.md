@@ -6,38 +6,17 @@
 
 \<h1 align="center">Newllow\</h1>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=17&duration=3500&pause=1200&color=7AA2F7&center=true&vCenter=true&width=700&lines=I+build+things+that+sit+behind+the+screen.;APIs.+Auth.+Caching.+Databases.;Backend+engineering+is+my+territory](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono\&size=17\&duration=3500\&pause=1200\&color=7AA2F7\&center=true\&vCenter=true\&width=700\&lines=I+build+things+that+sit+behind+the+screen.;APIs.+Auth.+Caching.+Databases.;Backend+engineering+is+my+territory)." alt="Typing SVG" />
-\</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=17&duration=3500&pause=1200&color=7AA2F7&center=true&vCenter=true&width=700&lines=I+build+things+that+sit+behind+the+screen.;APIs.+Auth.+Caching.+Databases.;Backend+engineering+is+my+territory](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono\&size=17\&duration=3500\&pause=1200\&color=7AA2F7\&center=true\&vCenter=true\&width=700\&lines=I+build+things+that+sit+behind+the+screen.;APIs.+Auth.+Caching.+Databases.;Backend+engineering+is+my+territory)." alt="Typing SVG" /> \</p>
 
-\<p align="center">
-&#x20; \<sub>Kalash Desai · IIIT Vadodara · Backend Engineer · Competitive Programmer\</sub>
-\</p>
+\<p align="center">   \<sub>Kalash Desai · IIIT Vadodara · Backend Engineer · Competitive Programmer\</sub> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/NewlAsh](https://github.com/NewlAsh)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Newllow-161B22?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Newllow-161B22?style=flat-square\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-Backend%20Engineering-161B22?style=flat-square](https://img.shields.io/badge/Focus-Backend%20Engineering-161B22?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Building-161B22?style=flat-square](https://img.shields.io/badge/Status-Building-161B22?style=flat-square)" />
-\</p>
+\<p align="center">   \<a href="[https://github.com/NewlAsh](https://github.com/NewlAsh)">     \<img src="[https://img.shields.io/badge/GitHub-Newllow-161B22?style=flat-square&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Newllow-161B22?style=flat-square\&logo=github\&logoColor=white)" />   \</a>   \<img src="[https://img.shields.io/badge/Focus-Backend%20Engineering-161B22?style=flat-square](https://img.shields.io/badge/Focus-Backend%20Engineering-161B22?style=flat-square)" />   \<img src="[https://img.shields.io/badge/Status-Building-161B22?style=flat-square](https://img.shields.io/badge/Status-Building-161B22?style=flat-square)" /> \</p>
 
 ---
 
 \<h2 align="center">01 / THE DEVELOPER\</h2>
 
-\<p align="center">
-&#x20; I like the part of software users never see.
-&#x20; \<br/>\<br/>
-&#x20; The request lifecycle. The schema. The cache that saves a query.
-&#x20; \<br/>
-&#x20; The token that guards a route. The database that keeps everything together.
-&#x20; \<br/>\<br/>
-&#x20; I build REST backends, experiment with system design,
-&#x20; and deliberately break things to understand how they fail.
-&#x20; \<br/>
-&#x20; Outside development, I solve and set competitive programming problems.
-\</p>
+\<p align="center">   I like the part of software users never see.   \<br/>\<br/>   The request lifecycle. The schema. The cache that saves a query.   \<br/>   The token that guards a route. The database that keeps everything together.   \<br/>\<br/>   I build REST backends, experiment with system design,   and deliberately break things to understand how they fail.   \<br/>   Outside development, I solve and set competitive programming problems. \</p>
 
 ---
 
@@ -77,11 +56,7 @@
 
 ### 🎨 Frontend
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
-\</p>
+\<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" /> \</p>
 
 ### 🤖 Machine Learning & Applied AI
 
