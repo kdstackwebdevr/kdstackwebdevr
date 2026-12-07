@@ -1,7 +1,8 @@
 <!-- ============ HEADER ============ -->
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ab8d17e7-c263-4c91-80e8-6c6437447a21" width="100%" alt="L banner" />
+  <img width=100% alt="l-banner" src="https://github.com/user-attachments/assets/c1599dd7-339f-485e-b269-e7fc07fac48d" />
+
 </p>
 
 <h1 align="center">Newllow</h1>
