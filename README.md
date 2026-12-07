@@ -202,5 +202,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,50:16324f,100:0d1117&height=120&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9a9aa0,50:2b2b2f,100:0d1117&height=120&section=footer" />
 </p>
