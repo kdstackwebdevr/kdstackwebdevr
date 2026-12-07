@@ -1,7 +1,7 @@
 <!-- ============ HEADER ============ -->
 
 <p align="center">
-  <img src="assets/l-banner.png" width="100%" alt="L — Death Note inspired monochrome banner" />
+  <img src="https://raw.githubusercontent.com/NewlAsh/NewlAsh/main/assets/l-banner.png" width="100%" alt="L — Death Note inspired monochrome banner" />
 </p>
 
 <h1 align="center">Newllow</h1>
