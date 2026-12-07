@@ -1,8 +1,7 @@
 <!-- ============ HEADER ============ -->
 
 <p align="center">
-<img width=100% alt="l-banner" src="https://github.com/user-attachments/assets/ab8d17e7-c263-4c91-80e8-6c6437447a21" />
-
+  <img src="https://github.com/user-attachments/assets/ab8d17e7-c263-4c91-80e8-6c6437447a21" width="100%" alt="L banner" />
 </p>
 
 <h1 align="center">Newllow</h1>
@@ -13,6 +12,8 @@
 
 <p align="center">
   <sub>Kalash Desai · IIIT Vadodara · Backend Engineer · Competitive Programmer</sub>
+  <br/>
+  <sub>Joint Secretary, IIITV Coding Club</sub>
 </p>
 
 <p align="center">
@@ -38,6 +39,8 @@
   and deliberately break things to understand how they fail.
   <br/>
   Outside development, I solve and set competitive programming problems.
+  <br/><br/>
+  I also serve as Joint Secretary of the Coding Club at IIIT Vadodara.
 </p>
 
 ---
